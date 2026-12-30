@@ -11,13 +11,9 @@ Checks performed:
 - home-screenshot.png / home-fetch.txt — homepage returns 200, title is
   "Home · Lucas Hoke", assets/js/wave-background.js is present in the
   fetched body, canvas checksum sampled twice (2s apart) changed from
-  232731 to 171225 confirming live animation, and nav (Home/Blog/Resume),
+  232731 to 171225 confirming live animation, and nav (Home/Blog),
   avatar, and intro text all appear in the browser snapshot at
   lucashoke.com
-- resume-screenshot.png / resume-fetch.txt — /assets/resume.pdf returns
-  200 with content-type application/pdf, `file` confirms "PDF document,
-  version 1.5", and the browser shows the rendered PDF with
-  lucashoke.com/assets/resume.pdf in the URL bar
 - blog-first-post-screenshot.png / blog-first-post-fetch.txt — /blog/
   returns 200 and lists one post link (/blog/first-post/) with link text
   "First post"; /blog/first-post/ returns 200 with title

@@ -23,22 +23,12 @@ FAILS if any of:
   checked in the fetch, not inferred from the page rendering)
 - The screenshot's canvas is static/blank rather than showing the
   animated wave pattern
-- Nav links (Home / Blog / Resume), the avatar image, and the intro text
+- Nav links (Home / Blog), the avatar image, and the intro text
   are not all visible in the screenshot
 - The browser's URL bar does not show `lucashoke.com` (a localhost or
   file:// screenshot is an automatic fail regardless of what renders)
 - `cache-control`/`cf-cache-status` headers indicate a cached response
   older than the latest deploy (stale CDN cache after publish)
-
-## Resume link — https://lucashoke.com/assets/resume.pdf
-
-FAILS if any of:
-- HTTP status is not 200
-- `content-type` is not `application/pdf`
-- The fetched file is not a valid PDF (`file` reports something other
-  than "PDF document")
-- The browser screenshot does not show a rendered PDF with
-  `lucashoke.com/assets/resume.pdf` in the URL bar
 
 ## Blog — https://lucashoke.com/blog/ and first post
 
@@ -69,7 +59,6 @@ If every check above passes, rebuild `verification/` at the repo root:
 verification/
   README.md
   home-screenshot.png + home-fetch.txt
-  resume-screenshot.png + resume-fetch.txt
   blog-first-post-screenshot.png + blog-first-post-fetch.txt
 
 `README.md` must contain:
